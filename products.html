@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products - ShopSmart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>ShopSmart</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html" class="active">Products</a>
+      <a href="cart.html">Cart</a>
+      <a href="checkout.html">Checkout</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="products-hero">
+      <h2>Shop by Category</h2>
+      <p>Explore our wide variety of products by category.</p>
+    </section>
+
+    <!-- Category Sections -->
+    <section class="products-category">
+      <h3>Electronics</h3>
+      <div class="products-grid">
+        <div class="product">
+          <img src="https://m.media-amazon.com/images/I/81hclxVZdbL._UF1000,1000_QL80_.jpg" alt="Wireless Headphones" loading="lazy">
+          <h4>Wireless Headphones</h4>
+          <p class="price">$59.99</p>
+          <button onclick="addToCart(1)" class="btn">Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="https://t4.ftcdn.net/jpg/06/07/19/39/360_F_607193901_g780INkYkNkmTfp8iEwBMWJEoCfkexdU.jpg" alt="Smartwatch" loading="lazy">
+          <h4>Smartwatch</h4>
+          <p class="price">$149.99</p>
+          <button onclick="addToCart(2)" class="btn">Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE_eb4MY9JLoIkRQfmgSe3tYCukbfOQNoy7Q&s" alt="Laptop" loading="lazy">
+          <h4>Laptop Pro</h4>
+          <p class="price">$999.99</p>
+          <button onclick="addToCart(3)" class="btn">Add to Cart</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="products-category">
+      <h3>Fashion</h3>
+      <div class="products-grid">
+        <div class="product">
+          <img src="https://images.meesho.com/images/products/447333106/4sbmv_512.webp?width=512" alt="Jacket" loading="lazy">
+          <h4>Men's Jacket</h4>
+          <p class="price">$120.00</p>
+          <button onclick="addToCart(4)" class="btn">Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="https://assets.myntassets.com/w_412,q_30,dpr_3,fl_progressive,f_webp/assets/images/2025/APRIL/24/YuOVk82R_7ef034bdb1a541ec82bce130b088be7a.jpg" alt="Dress" loading="lazy">
+          <h4>Fit & Flare Dress</h4>
+          <p class="price">$60.99</p>
+          <button onclick="addToCart(5)" class="btn">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product">
+          <img src="https://cdn.shopify.com/s/files/1/0266/6276/4597/files/floral_ethnic_wear_for_kids_by_utsa.jpg?v=1597833877" alt="Dress" loading="lazy">
+          <h4>Kids Dress</h4>
+          <p class="price">$28.99</p>
+          <button onclick="addToCart(5)" class="btn">Add to Cart</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="products-category">
+      <h3>Home & Living</h3>
+      <div class="products-grid">
+        <div class="product">
+          <img src="https://www.roselandfurniture.com/cdn/shop/files/RFCONWAY-3R-CHAR-GLOU-ELEC---Conway-Electric-3-Seater-Recliner-Charcoal---Angle1.jpg?v=1707239105&width=1200" alt="Sofa" loading="lazy">
+          <h4>Comfort Sofa</h4>
+          <p class="price">$499.99</p>
+          <button onclick="addToCart(6)" class="btn">Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="https://thoppia.com/wp-content/uploads/2023/09/solid_teakwood_diningtable_round_2.jpg" alt="Table" loading="lazy">
+          <h4>Wooden Table</h4>
+          <p class="price">$199.99</p>
+          <button onclick="addToCart(7)" class="btn">Add to Cart</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="products-category">
+      <h3>Beauty</h3>
+      <div class="products-grid">
+        <div class="product">
+          <img src="https://brownliving.in/cdn/shop/files/golden-glow-kit-handcrafted-natural-skin-care-lip-care-hamper-the-bare-bar-sustainable-gift-giving-brown-living-8904448008838-883645.jpg?v=1729628148" alt="Skincare Kit" loading="lazy">
+          <h4>Skincare Kit</h4>
+          <p class="price">$39.99</p>
+          <button onclick="addToCart(8)" class="btn">Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzOq3MuhoE3i68IlGwMmJPzIjndxHmD_Ji8w&s" alt="Lipstick Set" loading="lazy">
+          <h4>Lipstick Set</h4>
+          <p class="price">$25.99</p>
+          <button onclick="addToCart(9)" class="btn">Add to Cart</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <footer>
+  <div class="footer-links">
+    <div class="col">
+      <h4>About</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="#">Delivery Information</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="col">
+      <h4>My Account</h4>
+      <ul>
+        <li><a href="#">Sign In</a></li>
+        <li><a href="cart.html">View Cart</a></li>
+        <li><a href="#">My Wishlist</a></li>
+        <li><a href="#">Track My Order</a></li>
+        <li><a href="#">Help</a></li>
+      </ul>
+    </div>
+    <div class="col install">
+      <h4>Install App</h4>
+      <p>From App Store or Google Play</p>
+      <div class="row">
+        <img src="https://i.postimg.cc/Y2s5mLdR/app.jpg" alt="App Store">
+        <img src="https://i.postimg.cc/7YvyWTS6/play.jpg" alt="Google Play">
+      </div>
+      <p>Secured Payment Gateways</p>
+      <img src="https://i.postimg.cc/kgfzqVRW/pay.png" alt="Payment Gateways">
+    </div>
+  </div>
+  <p>&copy; 2025 ShopSmart. All rights reserved.</p>
+</footer>
+
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

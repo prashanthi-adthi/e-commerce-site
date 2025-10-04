@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout - ShopSmart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>ShopSmart</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart</a>
+      <a href="checkout.html" class="active">Checkout</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="checkout-hero">
+      <h2>Checkout</h2>
+      <p>Please provide your details to place the order.</p>
+    </section>
+
+    <section class="checkout-container">
+      <div class="checkout-form-wrap">
+        <h3>Billing Information</h3>
+        <form id="checkout-form">
+          <label>Full Name
+            <input type="text" id="name" required>
+          </label>
+          <label>Email Address
+            <input type="email" id="email" required>
+          </label>
+          <label>Shipping Address
+            <textarea id="address" required></textarea>
+          </label>
+          <label>Payment Method
+            <select id="payment" required>
+              <option value="">Select</option>
+              <option value="credit">Credit Card</option>
+              <option value="debit">Debit Card</option>
+              <option value="cod">Cash on Delivery</option>
+            </select>
+          </label>
+          <button type="submit" class="btn">Place Order</button>
+        </form>
+        <p id="order-message"></p>
+      </div>
+
+      <div class="checkout-summary-wrap">
+        <h3>Order Summary</h3>
+        <table class="cart-table" id="checkout-summary">
+          <!-- JS will populate order items here -->
+        </table>
+        <p id="checkout-total"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <footer>
+  <div class="footer-links">
+    <div class="col">
+      <h4>About</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="#">Delivery Information</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="col">
+      <h4>My Account</h4>
+      <ul>
+        <li><a href="#">Sign In</a></li>
+        <li><a href="cart.html">View Cart</a></li>
+        <li><a href="#">My Wishlist</a></li>
+        <li><a href="#">Track My Order</a></li>
+        <li><a href="#">Help</a></li>
+      </ul>
+    </div>
+    <div class="col install">
+      <h4>Install App</h4>
+      <p>From App Store or Google Play</p>
+      <div class="row">
+        <img src="https://i.postimg.cc/Y2s5mLdR/app.jpg" alt="App Store">
+        <img src="https://i.postimg.cc/7YvyWTS6/play.jpg" alt="Google Play">
+      </div>
+      <p>Secured Payment Gateways</p>
+      <img src="https://i.postimg.cc/kgfzqVRW/pay.png" alt="Payment Gateways">
+    </div>
+  </div>
+  <p>&copy; 2025 ShopSmart. All rights reserved.</p>
+</footer>
+
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
